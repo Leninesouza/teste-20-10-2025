@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="dc6df635-3389-43d8-a6af-c73c9814c7f6" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/studentregistration/model/ViaCEPResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/studentregistration/model/ViaCEPResponse.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/studentregistration/vcr/VCRViaCEPService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/studentregistration/vcr/VCRViaCEPService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/example/studentregistration/vcr/VCRViaCEPServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/example/studentregistration/vcr/VCRViaCEPServiceTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/vcr_cassettes/cep_invalido_test.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/vcr_cassettes/cep_invalido_test.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/vcr_cassettes/viacep_test.json" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/vcr_cassettes/viacep_test.json" afterDir="false" />
-    </list>
+    <list default="true" id="dc6df635-3389-43d8-a6af-c73c9814c7f6" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -72,7 +66,7 @@
       <option name="presentableId" value="Default" />
       <updated>1761092596775</updated>
       <workItem from="1761092599254" duration="3312000" />
-      <workItem from="1761095951423" duration="314000" />
+      <workItem from="1761095951423" duration="623000" />
     </task>
     <servers />
   </component>

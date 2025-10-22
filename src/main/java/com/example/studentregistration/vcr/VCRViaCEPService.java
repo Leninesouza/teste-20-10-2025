@@ -109,7 +109,8 @@ public class VCRViaCEPService {
             }
         }
         
-        if (jsonResponse.contains("\"bairro\"")) {
+        if (jsonResponse.contains("\"bairro\"")) {git remote remove origin
+
             int start = jsonResponse.indexOf("\"bairro\":\"") + 10;
             int end = jsonResponse.indexOf("\"", start);
             if (start > 9 && end > start) {
