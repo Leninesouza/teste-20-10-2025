@@ -5,6 +5,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.TestPropertySource;
+import org.springframework.web.client.HttpClientErrorException;
 
 import java.io.File;
 import java.io.IOException;
@@ -70,5 +71,21 @@ class VCRViaCEPServiceTest {
             // This demonstrates the intended usage
             // ViaCEPResponse response = vcrViaCEPService.buscarEnderecoPorCEP("01001000", cassetteName, true);
         });
+    }
+
+    @Test
+    void buscarEnderecoPorCEP_invalido_lancaErro404() {
+        var vcrService = new VCRService();
+        var vcrViaCEPService = new VCRViaCEPService(vcrService);
+
+        String cepInvalido = "00000000";
+        String cassetteName = "cep_invalido_test";
+
+        var ex = assertThrows(HttpClientErrorException.class, () -> {
+            vcrViaCEPService.buscarEnderecoPorCEP(cepInvalido, cassetteName, true);
+        });
+
+        assertEquals(404, ex.getStatusCode().value());
+        System.out.println("Erro 404 lançado por um cep inexistente: " + cepInvalido);
     }
 }

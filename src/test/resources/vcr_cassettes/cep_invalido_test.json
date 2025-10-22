@@ -1,0 +1,73 @@
+{
+  "interactions" : [ {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 21, 43, 11, 213930400 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 21, 48, 34, 325363100 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 21, 55, 15, 628874700 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 21, 56, 54, 344756800 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 22, 9, 44, 46338900 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 22, 21, 34, 474604300 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 22, 21, 35, 322880800 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 22, 22, 29, 412250900 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 22, 24, 33, 55319800 ]
+  }, {
+    "method" : "GET",
+    "url" : "https://viacep.com.br/ws/00000000/json/",
+    "requestBody" : "",
+    "responseStatus" : 200,
+    "responseBody" : "{\n  \"erro\": \"true\"\n}",
+    "timestamp" : [ 2025, 10, 21, 22, 26, 24, 912321600 ]
+  } ]
+}

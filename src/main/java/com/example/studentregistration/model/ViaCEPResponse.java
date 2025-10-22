@@ -13,7 +13,7 @@ public class ViaCEPResponse {
     private String gia;
     private String ddd;
     private String siafi;
-
+    private boolean erro;
     // Getters and setters
     public String getCep() {
         return cep;
@@ -93,5 +93,13 @@ public class ViaCEPResponse {
 
     public void setSiafi(String siafi) {
         this.siafi = siafi;
+    }
+
+    public boolean getErro() {
+        return erro;
+    }
+
+    public void setErro(boolean erro) {
+        this.erro = erro;
     }
 }

@@ -3,8 +3,10 @@ package com.example.studentregistration.vcr;
 import com.example.studentregistration.model.ViaCEPResponse;
 import org.springframework.http.HttpEntity;
 import org.springframework.http.HttpMethod;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
+import org.springframework.web.client.HttpClientErrorException;
 import org.springframework.web.client.RestTemplate;
 
 @Service
@@ -68,6 +70,9 @@ public class VCRViaCEPService {
                 ViaCEPResponse result = response.getBody();
                 if (result != null) {
                     result.setCep(cepFormatado); // Ensure the cep field contains only numbers
+                    if (Boolean.TRUE.equals(result.getErro())) {
+                        throw new HttpClientErrorException(HttpStatus.NOT_FOUND, "CEP não encontrado");
+                    }
                 }
                 
                 return result;
@@ -75,7 +80,10 @@ public class VCRViaCEPService {
                 // In replay mode, return from cassette
                 return null; // Will be handled by the VCRReplayResponse
             }
-        } catch (Exception e) {
+        } catch (HttpClientErrorException e) {
+            throw e;
+        }
+        catch (Exception e) {
             throw new RuntimeException("Erro ao buscar CEP na API ViaCEP: " + e.getMessage(), e);
         }
     }
